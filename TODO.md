@@ -1,6 +1,6 @@
 # Design work and checks
 
-- [ ] Choose a theme and sketch the layout before coding.
+- [x] Choose a theme and sketch the layout before coding.
 - [ ] Fill in the stylesheet header, including design name and sources.
 - [ ] Customize every section, typography, palette, and all three menus.
 - [ ] Test all three style links, Next, View All, and View CSS.
