@@ -10,19 +10,46 @@
   box-sizing: border-box;
 }
 
+
 body {
   margin: 0;
-  background: #edf0f2;
+  background: #74c7ff;
   color: #20242a;
   font-family: system-ui, sans-serif;
   line-height: 1.6;
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  height: 100%;
+  width: 3000px;
+  background-image: URL("./Images/Screenshot_20261202_121658\ \(1\).png");
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  animation: BackgroundScroll 5s linear infinite;
+  z-index: -1;
+}
+
+@keyframes BackgroundScroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 .page-wrapper {
   max-width: 60rem;
   margin: auto;
   padding: 1rem;
-  background: #fff;
 }
 
 h1,
